@@ -19,3 +19,5 @@ Arduino Nano Every: https://store.arduino.cc/usa/nano-every
 Every Pinouts: https://content.arduino.cc/assets/Pinout-NANOevery_v1.pdf   
 
 **Electronics Resources:**
+What is a Circuit: https://learn.sparkfun.com/tutorials/what-is-a-circuit   
+How to use a Breadboard: https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/
