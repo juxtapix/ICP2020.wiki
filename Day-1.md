@@ -13,7 +13,7 @@ _"Arduino is an open-source electronics platform based on easy-to-use hardware a
 
 **Arduino Resources**    
 Install IDE: https://www.arduino.cc/en/Main/Software  
-Install Drivers: https://www.arduino.cc/en/Guide/NANOEvery#toc3
+Install Drivers: https://www.arduino.cc/en/Guide/NANOEvery#toc3   
 Reference: https://www.arduino.cc/reference/en/  
 Built-in Examples: https://www.arduino.cc/en/Tutorial/BuiltInExamples  
 Arduino Nano Every: https://store.arduino.cc/usa/nano-every   
