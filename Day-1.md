@@ -1,8 +1,7 @@
 # Day 1
 
 
-**Arduino Resources**   
-Intro: https://www.arduino.cc/en/Guide/Introduction  
+**Arduino Resources**    
 Install: https://www.arduino.cc/en/Main/Software  
 Reference: https://www.arduino.cc/reference/en/  
 Built-in Examples: https://www.arduino.cc/en/Tutorial/BuiltInExamples  
