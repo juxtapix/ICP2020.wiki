@@ -20,4 +20,5 @@ Every Pinouts: https://content.arduino.cc/assets/Pinout-NANOevery_v1.pdf
 
 **Electronics Resources:**   
 What is a Circuit: https://learn.sparkfun.com/tutorials/what-is-a-circuit   
-How to use a Breadboard: https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/
+How to use a Breadboard: https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/   
+Resistors: https://learn.sparkfun.com/tutorials/resistors/
