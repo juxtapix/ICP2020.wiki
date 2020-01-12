@@ -23,4 +23,7 @@ Every Pinouts: https://content.arduino.cc/assets/Pinout-NANOevery_v1.pdf
 What is Electricity: https://electronicsclub.info/electron.htm   
 What is a Circuit: https://learn.sparkfun.com/tutorials/what-is-a-circuit   
 How to use a Breadboard: https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/   
+
+**Electronics Components:**  
+LED: https://electronicsclub.info/leds.htm  
 Resistors: https://learn.sparkfun.com/tutorials/resistors/
