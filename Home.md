@@ -2,9 +2,12 @@ Welcome to the ICP2020 wiki!
 
 
 ## Books:
-**Physical Computing Books:**  
+**Arduino Books:**  
 Make: Learn Electronics with Arduino: An Illustrated Beginner’s Guide to Physical Computing Jody Culkin and Eric Hagan ©2017,Maker Media; ISBN 978-1680453744
 
+Getting Started with Arduino, 2nd edition, Massimo Banzi ©2011, O’Reilly Media ISBN 10: 0-596-15551-4 | ISBN 13: 9780596155513    
+
+**Physical Computing Books:**  
 Making Things Talk 3rd Edition Tom Igoe ©O’Reilly Media/Make, 2017
 
 Making Things Move, Dustyn Roberts ©2010,McGraw-Hill/TAB ISBN-10: 0071741674 | ISBN-13: 978-0071741675
