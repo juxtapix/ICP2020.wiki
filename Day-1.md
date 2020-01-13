@@ -26,5 +26,5 @@ How to use a Breadboard: https://learn.sparkfun.com/tutorials/how-to-use-a-bread
 
 **Electronics Components:**  
 LED: https://electronicsclub.info/leds.htm  
-Resistors: https://learn.sparkfun.com/tutorials/resistors/
+Resistors: https://learn.sparkfun.com/tutorials/resistors/  
 Buttons & Switches: https://learn.sparkfun.com/tutorials/switch-basics/
