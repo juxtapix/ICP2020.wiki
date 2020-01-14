@@ -21,3 +21,4 @@ Voltage Divider: https://learn.sparkfun.com/tutorials/voltage-dividers/all
 **Electronics Components:**  
 RGB LED: https://www.youtube.com/watch?v=wqzfbImsrPE   
 Variable Resistor: https://electronicsclub.info/variableresistors.htm   
+Neopixel: https://learn.adafruit.com/adafruit-neopixel-uberguide/
