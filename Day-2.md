@@ -1,0 +1,19 @@
+# Day 2
+
+INPUT -> COMPUTATION -> OUTPUT
+
+## Review
+- Digital Input
+- Digital Output
+- Sudocode
+- If Statement (If / else)
+
+## Interactivity:
+- Interactive vs Reactive
+
+**Electronics Resources:** 
+Voltage Divider: https://learn.sparkfun.com/tutorials/voltage-dividers/all   
+
+**Electronics Components:**  
+RGB LED: https://www.youtube.com/watch?v=wqzfbImsrPE
+Variable Resistor: https://electronicsclub.info/variableresistors.htm  
