@@ -8,9 +8,9 @@ INPUT -> COMPUTATION -> OUTPUT
 - Sudocode
 - If Statement (If / else)
 
-## Interactivity:
+## Interactivity:   
 - Interactive vs Reactive
-
+   
 **Electronics Resources:**    
 Voltage Divider: https://learn.sparkfun.com/tutorials/voltage-dividers/all   
 
