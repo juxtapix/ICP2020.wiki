@@ -19,6 +19,10 @@ Built-in Examples: https://www.arduino.cc/en/Tutorial/BuiltInExamples
 Arduino Nano Every: https://store.arduino.cc/usa/nano-every   
 Arduino Every Pinouts: https://content.arduino.cc/assets/Pinout-NANOevery_v1.pdf   
 
+**Arduino Topics:**   
+- Digital Output
+- Digital Input
+
 **Electronics Resources:**  
 What is Electricity: https://electronicsclub.info/electron.htm   
 What is a Circuit: https://learn.sparkfun.com/tutorials/what-is-a-circuit   
