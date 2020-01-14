@@ -11,7 +11,7 @@ INPUT -> COMPUTATION -> OUTPUT
 ## Interactivity:
 - Interactive vs Reactive
 
-**Electronics Resources:** 
+**Electronics Resources:**    
 Voltage Divider: https://learn.sparkfun.com/tutorials/voltage-dividers/all   
 
 **Electronics Components:**  
