@@ -15,5 +15,5 @@ INPUT -> COMPUTATION -> OUTPUT
 Voltage Divider: https://learn.sparkfun.com/tutorials/voltage-dividers/all   
 
 **Electronics Components:**  
-RGB LED: https://www.youtube.com/watch?v=wqzfbImsrPE
-Variable Resistor: https://electronicsclub.info/variableresistors.htm  
+RGB LED: https://www.youtube.com/watch?v=wqzfbImsrPE   
+Variable Resistor: https://electronicsclub.info/variableresistors.htm   
