@@ -11,6 +11,10 @@ INPUT -> COMPUTATION -> OUTPUT
 ## Interactivity:   
 - Interactive vs Reactive
    
+**Arduino Topics:**   
+- "Analog Output" (PWM)
+- Analog Input
+
 **Electronics Resources:**    
 Voltage Divider: https://learn.sparkfun.com/tutorials/voltage-dividers/all   
 
