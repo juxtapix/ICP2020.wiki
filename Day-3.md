@@ -19,4 +19,5 @@ INPUT -> COMPUTATION -> OUTPUT
 
 **Electronics Components:**  
 Neopixel: https://learn.adafruit.com/adafruit-neopixel-uberguide/  
+PIR: https://www.kiwi-electronics.nl/image/cache/cache/3001-4000/3178/additional/01d4-passiveinfrared_sensor_wiring-0-1-1000x667.jpg
 Servo Motor: https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors  
