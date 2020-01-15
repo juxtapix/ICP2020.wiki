@@ -19,4 +19,4 @@ INPUT -> COMPUTATION -> OUTPUT
 
 **Electronics Components:**  
 Neopixel: https://learn.adafruit.com/adafruit-neopixel-uberguide/  
-https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors  
+Servo Motor: https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors  
